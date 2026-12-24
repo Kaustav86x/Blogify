@@ -3,7 +3,7 @@ import savior from '../assets/TheSavior.md?raw';
 import begin from '../assets/TheBeginning.md?raw';
 import birth from '../assets/Rebirth.md?raw';
 import voidd from '../assets/TheVoid.md?raw';
-import perfect from '../assests/PerfectLife.md?raw';
+import perfect from '../assets/PerfectLife.md?raw';
 
 export const SlugPieces = [
 
