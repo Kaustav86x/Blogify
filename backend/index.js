@@ -16,7 +16,7 @@ app.use(express.json())
 app.options("*", cors()); //handle preflight requests
 // cors
 const allowedOrigins = [
-    'https://blogify-frontend.vercel.app',
+    'https://blogify-frontend-rosy.vercel.app',
     'http://localhost:5173',
     'https://www.kdey.blog',
     'https://kdey.blog',           // without www as well
