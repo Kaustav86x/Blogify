@@ -1,5 +1,5 @@
-# ** Perfect Life **
-
+# **Perfect Life**
+<br>
 Even after spending countless sleepless nights, I'm still wandering around that one question - "Why am I still not chosen ?". Did I lose a bet against life ? Did I forget to collect a memo or a set of instructions others seem to be following ? I don't know what's happening ! 
 <br>
 Let me take you back to the night I was fucked ( mentally ) for the first time ! 
