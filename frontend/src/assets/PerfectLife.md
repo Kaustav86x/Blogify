@@ -6,7 +6,7 @@ Even after spending countless sleepless nights, I'm still wandering around that 
 Let me take you back to the night I was fucked ( mentally ) for the first time ! 
 <br>
 <br>
-That night I finally realised how does it feel to be rejected. Never thought it'd affect me in long term. 
+That night I finally realised how does it feel to be rejected. Never thought it'd affect me in the long term. 
 <br>
 <br>
 Fast forward to 2026. 3 years have passed. 
@@ -21,7 +21,9 @@ Oh my! I was never expecting to turn out to be someone who just exists! It's fun
 Am I paying the price of being too aware or too paranoid ? Over analysing small things as if I'm appointed as an investigator of a double homicide in a small town far far away from the city life ! I'm not sure since when I started complicating life but I do remember that I thought If I read philosophy and utter some complex philosophical jargons, people would crown me as their "Modern day Kafka" ! Well, something quite opposite happened. People started finding me boring. I used to be angry. 
 <br>
 <br>
-"Why isn't it working? I was supposed to be loved by everyone". 
+"Why isn't it working?"
+<br>
+"I was supposed to be loved by everyone !!!". 
 <br>
 <br>
 That's when I not only felt but also realised the meaning of another couple of words and phrases - "Daydreaming", "Idiot", "Gaslighting", "False hope" and the list is long, though very predictable. I used to blame the people. Eventually, I discovered the problem. 
@@ -33,7 +35,11 @@ WHAT A SURPRISE ! It's me.
 Constantly putting myself in between 'Longing for intimacy' and 'Longing to be chosen', I no longer know the difference. The idea of perfect life turned into a ego-driven, crooked ideology. 
 <br>
 <br>
-Financial Independence. High bodycount. A group of people who bows down to me no matter what.
+Financial Independence.
+<br>
+High bodycount.
+<br>
+A group of people who bows down to me no matter what.
 <br>
 <br>
 ( Maybe I should stop watching too many movies ! )
