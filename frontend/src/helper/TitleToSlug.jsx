@@ -17,6 +17,5 @@ export const SlugBlogs = [
   {title: 'CriminalPsychologyInMyWords', content: crm, slug: 'criminal-psychology-in-my-words', publishDate: new Date('2024-05-12'), image:''},
   {title: 'AnUnnamedPiece', content: unname, slug: 'an-unnamed-piece', publishDate: new Date('2025-10-05'), image:''},
   {title: 'Intoxication', content: Intox, slug: 'intoxication', publishDate: new Date('2026-01-07'), image:''},
-  {title: 'PerfectLife', content: Perfect, slug: 'perfect-life, publishDate: new Date('2026-12-24'),
-image:''}
+  {title: 'PerfectLife', content: Perfect, slug: 'perfect-life', publishDate: new Date('2026-12-24'), image:''}
 ]
