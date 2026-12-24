@@ -22,9 +22,14 @@ WHAT A SURPRISE ! It's me.
 
 Constantly putting myself in between 'Longing for intimacy' and 'Longing to be chosen', I no longer know the difference. The idea of perfect life turned into a ego-driven, crooked ideology. 
 
-Financial Independence
-High bodycount 
-A group of people who bows down to me no matter what
+
+ 
+
+
+| | | |
+| :--- | :--- | :--- |
+| Financial Independence. | High bodycount. | A group of people who bows down to me no matter what. |
+
 
 ( Maybe I should stop watching too many movies ! )
 
