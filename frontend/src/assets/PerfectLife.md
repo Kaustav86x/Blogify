@@ -18,6 +18,7 @@ Am I paying the price of being too aware or too paranoid ? Over analysing small 
 <br>
 That's when I not only felt but also realised the meaning of another couple of words and phrases - "Daydreaming", "Idiot", "Gaslighting", "False hope" and the list is long, though very predictable. I used to blame the people. Eventually, I discovered the problem. 
 <br>
+<br>
 WHAT A SURPRISE ! It's me. 
 <br>
 Constantly putting myself in between 'Longing for intimacy' and 'Longing to be chosen', I no longer know the difference. The idea of perfect life turned into a ego-driven, crooked ideology. 
